@@ -1,1 +1,1 @@
-[Error messages]
+JMock Wiki
